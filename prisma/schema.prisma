@@ -13,3 +13,18 @@ datasource db {
   provider = "postgresql"
   url      = env("DATABASE_URL")
 }
+model User {
+  id       String @id @default(uuid())
+  email    String @unique
+  name     String?
+  password String
+  post     Post[]
+}
+model Post {
+  id    String @unique @default(uuid())
+  title String
+  description String
+  author User @relation(fields: [authorId], references: [id])
+  authorId String
+  createdAt DateTime @default(now())
+}

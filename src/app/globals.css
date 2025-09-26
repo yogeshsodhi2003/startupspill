@@ -111,6 +111,60 @@
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
 }
+@layer utilities {
+  .font-awesome {
+    font-family: 'awesome', sans-serif;
+  }
+  .font-milker {
+    font-family: 'milker', sans-serif;
+  }
+  .font-comic {
+    font-family: 'comic', sans-serif;
+  }
+   .shadow-rect {
+    box-shadow: 20px 20px 0px rgba(0, 0, 0);
+  }
+
+  .heading{
+    font-size: 1.5rem;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 5px;
+    height: 20rem;
+    background-color: #ff2969;
+  }
+  .head-text{
+    font-size: 2.5rem;
+    font-weight: 500;
+  }
+
+  .search-bar{
+    
+    padding: 1rem;
+     padding-right: 10rem; 
+    border-radius: 5.5rem;
+    border: 5px solid black;
+    background: white;
+    color: #FF748B;
+    outline: none;
+    font-size: x-large;
+
+  }
+  .card{
+    padding: 1rem;
+    border-radius: 2rem;
+    border-top: 5px  solid black;
+      border-right: 12px  solid black;
+        border-bottom: 12px  solid black;
+          border-left: 5px  solid black;
+
+  }
+  
+}
+
 
 @layer base {
   * {

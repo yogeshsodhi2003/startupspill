@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useRouter } from "next/navigation";
 
-import { createStartup } from "@/app/(root)/action/createStartup/page";
+import { createStartup } from "@/app/action/createStartup/page";
 
 const Createform = () => {
   const router = useRouter();
